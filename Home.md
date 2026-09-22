@@ -1,1 +1,1 @@
-Welcome to the Skarn wiki!
+Skarn Wiki

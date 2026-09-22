@@ -1,2 +1,1 @@
-* [[Skarn Wiki]]
 * [[Actors benchmark]]
