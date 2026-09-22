@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 380" width="780" height="380" role="img" aria-label="Pure I/O: speed-up by worker count. each contender relative to its own 1-worker value · dashed = perfect scaling">
+<title>Pure I/O: speed-up by worker count. each contender relative to its own 1-worker value · dashed = perfect scaling</title>
+<style>
+svg{--surface:#ffffff;--ink:#17202c;--muted:#586476;--faint:#8b95a5;--rule:#dbe0e7;--grid:#e7ebf0;--skarn:#0b7d74;--subinterp:#3572a5;--threads:#8a94a6;--procs:#b07d12;--prefork:#7a4fa3;--ftthreads:#b3306b}
+@media (prefers-color-scheme: dark){svg{--surface:#161b22;--ink:#e6ebf1;--muted:#a2adbd;--faint:#74808f;--rule:#2b3440;--grid:#232b36;--skarn:#3cc2b4;--subinterp:#6aa6dc;--threads:#9aa4b5;--procs:#deaa3c;--prefork:#b38ae0;--ftthreads:#ec79a8}}
+.bg{fill:var(--surface);stroke:var(--rule)}
+text{font-family:ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, Menlo, monospace;font-size:12px;fill:var(--muted)}
+.t{font-family:-apple-system, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif;font-size:16px;font-weight:600;fill:var(--ink)}
+.st{font-family:-apple-system, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif;font-size:12.5px;fill:var(--muted)}
+.ax{font-family:-apple-system, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif;font-size:12px;fill:var(--faint)}
+.lab{font-family:-apple-system, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif;font-size:13px;fill:var(--ink)}
+.val{fill:var(--ink);font-weight:600}
+.g{stroke:var(--grid);stroke-width:1}
+.b{stroke:var(--rule);stroke-width:1}
+.ideal{stroke:var(--faint);stroke-width:1;stroke-dasharray:3 4;fill:none}
+.cover{fill:var(--surface);fill-opacity:.5}
+.f-skarn{fill:var(--skarn)} .s-skarn{stroke:var(--skarn);fill:none} .x-skarn{fill:var(--skarn)}
+.f-subinterp{fill:var(--subinterp)} .s-subinterp{stroke:var(--subinterp);fill:none} .x-subinterp{fill:var(--subinterp)}
+.f-ftthreads{fill:var(--ftthreads)} .s-ftthreads{stroke:var(--ftthreads);fill:none} .x-ftthreads{fill:var(--ftthreads)}
+.f-threads{fill:var(--threads)} .s-threads{stroke:var(--threads);fill:none} .x-threads{fill:var(--threads)}
+.f-procs{fill:var(--procs)} .s-procs{stroke:var(--procs);fill:none} .x-procs{fill:var(--procs)}
+.f-prefork{fill:var(--prefork)} .s-prefork{stroke:var(--prefork);fill:none} .x-prefork{fill:var(--prefork)}
+</style>
+<rect class="bg" x="0.5" y="0.5" width="779" height="379" rx="10"/>
+<text class="t" x="24" y="34">Pure I/O: speed-up by worker count</text>
+<text class="st" x="24" y="55">each contender relative to its own 1-worker value · dashed = perfect scaling</text>
+<line x1="70.0" y1="332.0" x2="548.0" y2="332.0" class="b"/>
+<text x="60.0" y="336.0" text-anchor="end">0×</text>
+<line x1="70.0" y1="290.7" x2="548.0" y2="290.7" class="g"/>
+<text x="60.0" y="294.7" text-anchor="end">1×</text>
+<line x1="70.0" y1="249.3" x2="548.0" y2="249.3" class="g"/>
+<text x="60.0" y="253.3" text-anchor="end">2×</text>
+<line x1="70.0" y1="208.0" x2="548.0" y2="208.0" class="g"/>
+<text x="60.0" y="212.0" text-anchor="end">3×</text>
+<line x1="70.0" y1="166.7" x2="548.0" y2="166.7" class="g"/>
+<text x="60.0" y="170.7" text-anchor="end">4×</text>
+<line x1="70.0" y1="125.3" x2="548.0" y2="125.3" class="g"/>
+<text x="60.0" y="129.3" text-anchor="end">5×</text>
+<line x1="70.0" y1="84.0" x2="548.0" y2="84.0" class="g"/>
+<text x="60.0" y="88.0" text-anchor="end">6×</text>
+<text x="70.0" y="352.0" text-anchor="middle">1</text>
+<text x="113.5" y="352.0" text-anchor="middle">2</text>
+<text x="200.4" y="352.0" text-anchor="middle">4</text>
+<text x="287.3" y="352.0" text-anchor="middle">6</text>
+<text x="548.0" y="352.0" text-anchor="middle">12</text>
+<text x="309.0" y="370.0" text-anchor="middle" class="ax">workers</text>
+<polyline class="ideal" points="70.0,290.7 113.5,249.3 200.4,166.7 287.3,84.0"/>
+<text x="293.3" y="88.0" class="ax">ideal</text>
+<polyline class="s-subinterp" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" points="70.0,290.7 113.5,279.8 200.4,275.5 287.3,275.9 548.0,276.9"/>
+<circle cx="70.0" cy="290.7" r="3" class="x-subinterp"/>
+<circle cx="113.5" cy="279.8" r="3" class="x-subinterp"/>
+<circle cx="200.4" cy="275.5" r="3" class="x-subinterp"/>
+<circle cx="287.3" cy="275.9" r="3" class="x-subinterp"/>
+<circle cx="548.0" cy="276.9" r="3" class="x-subinterp"/>
+<polyline class="s-ftthreads" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" points="70.0,290.7 113.5,287.3 200.4,293.4 287.3,288.9 548.0,287.5"/>
+<circle cx="70.0" cy="290.7" r="3" class="x-ftthreads"/>
+<circle cx="113.5" cy="287.3" r="3" class="x-ftthreads"/>
+<circle cx="200.4" cy="293.4" r="3" class="x-ftthreads"/>
+<circle cx="287.3" cy="288.9" r="3" class="x-ftthreads"/>
+<circle cx="548.0" cy="287.5" r="3" class="x-ftthreads"/>
+<polyline class="s-threads" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" points="70.0,290.7 113.5,287.1 200.4,285.8 287.3,284.8 548.0,286.3"/>
+<circle cx="70.0" cy="290.7" r="3" class="x-threads"/>
+<circle cx="113.5" cy="287.1" r="3" class="x-threads"/>
+<circle cx="200.4" cy="285.8" r="3" class="x-threads"/>
+<circle cx="287.3" cy="284.8" r="3" class="x-threads"/>
+<circle cx="548.0" cy="286.3" r="3" class="x-threads"/>
+<polyline class="s-procs" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" points="70.0,290.7 113.5,269.7 200.4,268.3 287.3,271.2 548.0,269.3"/>
+<circle cx="70.0" cy="290.7" r="3" class="x-procs"/>
+<circle cx="113.5" cy="269.7" r="3" class="x-procs"/>
+<circle cx="200.4" cy="268.3" r="3" class="x-procs"/>
+<circle cx="287.3" cy="271.2" r="3" class="x-procs"/>
+<circle cx="548.0" cy="269.3" r="3" class="x-procs"/>
+<polyline class="s-prefork" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" points="70.0,290.7 113.5,273.0 200.4,266.6 287.3,268.2 548.0,272.2"/>
+<circle cx="70.0" cy="290.7" r="3" class="x-prefork"/>
+<circle cx="113.5" cy="273.0" r="3" class="x-prefork"/>
+<circle cx="200.4" cy="266.6" r="3" class="x-prefork"/>
+<circle cx="287.3" cy="268.2" r="3" class="x-prefork"/>
+<circle cx="548.0" cy="272.2" r="3" class="x-prefork"/>
+<polyline class="s-skarn" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" points="70.0,290.7 113.5,282.9 200.4,281.0 287.3,283.8 548.0,281.9"/>
+<circle cx="70.0" cy="290.7" r="4" class="x-skarn"/>
+<circle cx="113.5" cy="282.9" r="4" class="x-skarn"/>
+<circle cx="200.4" cy="281.0" r="4" class="x-skarn"/>
+<circle cx="287.3" cy="283.8" r="4" class="x-skarn"/>
+<circle cx="548.0" cy="281.9" r="4" class="x-skarn"/>
+<polyline class="s-procs" stroke-width="1" points="553.0,269.3 564.0,247.0 570.0,247.0"/>
+<text x="574.0" y="251.0" class="lab">Python procs <tspan class="val x-procs" style="font-family:ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, Menlo, monospace;font-size:12px">1.5×</tspan></text>
+<polyline class="s-prefork" stroke-width="1" points="553.0,272.2 564.0,264.0 570.0,264.0"/>
+<text x="574.0" y="268.0" class="lab">Python prefork <tspan class="val x-prefork" style="font-family:ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, Menlo, monospace;font-size:12px">1.4×</tspan></text>
+<polyline class="s-subinterp" stroke-width="1" points="553.0,276.9 564.0,281.0 570.0,281.0"/>
+<text x="574.0" y="285.0" class="lab">Python subinterp <tspan class="val x-subinterp" style="font-family:ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, Menlo, monospace;font-size:12px">1.3×</tspan></text>
+<polyline class="s-skarn" stroke-width="1" points="553.0,281.9 564.0,298.0 570.0,298.0"/>
+<text x="574.0" y="302.0" class="lab">Skarn (actors) <tspan class="val x-skarn" style="font-family:ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, Menlo, monospace;font-size:12px">1.2×</tspan></text>
+<polyline class="s-threads" stroke-width="1" points="553.0,286.3 564.0,315.0 570.0,315.0"/>
+<text x="574.0" y="319.0" class="lab">Python threads (GIL) <tspan class="val x-threads" style="font-family:ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, Menlo, monospace;font-size:12px">1.1×</tspan></text>
+<polyline class="s-ftthreads" stroke-width="1" points="553.0,287.5 564.0,332.0 570.0,332.0"/>
+<text x="574.0" y="336.0" class="lab">Python free-threaded <tspan class="val x-ftthreads" style="font-family:ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, Menlo, monospace;font-size:12px">1.1×</tspan></text>
+</svg>

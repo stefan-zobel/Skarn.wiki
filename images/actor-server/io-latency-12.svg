@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 342" width="780" height="342" role="img" aria-label="Pure I/O: latency at 12 workers. bar to p50, line to p99, mark at p95 · labels: p50 / p99 in ms">
+<title>Pure I/O: latency at 12 workers. bar to p50, line to p99, mark at p95 · labels: p50 / p99 in ms</title>
+<style>
+svg{--surface:#ffffff;--ink:#17202c;--muted:#586476;--faint:#8b95a5;--rule:#dbe0e7;--grid:#e7ebf0;--skarn:#0b7d74;--subinterp:#3572a5;--threads:#8a94a6;--procs:#b07d12;--prefork:#7a4fa3;--ftthreads:#b3306b}
+@media (prefers-color-scheme: dark){svg{--surface:#161b22;--ink:#e6ebf1;--muted:#a2adbd;--faint:#74808f;--rule:#2b3440;--grid:#232b36;--skarn:#3cc2b4;--subinterp:#6aa6dc;--threads:#9aa4b5;--procs:#deaa3c;--prefork:#b38ae0;--ftthreads:#ec79a8}}
+.bg{fill:var(--surface);stroke:var(--rule)}
+text{font-family:ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, Menlo, monospace;font-size:12px;fill:var(--muted)}
+.t{font-family:-apple-system, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif;font-size:16px;font-weight:600;fill:var(--ink)}
+.st{font-family:-apple-system, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif;font-size:12.5px;fill:var(--muted)}
+.ax{font-family:-apple-system, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif;font-size:12px;fill:var(--faint)}
+.lab{font-family:-apple-system, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif;font-size:13px;fill:var(--ink)}
+.val{fill:var(--ink);font-weight:600}
+.g{stroke:var(--grid);stroke-width:1}
+.b{stroke:var(--rule);stroke-width:1}
+.ideal{stroke:var(--faint);stroke-width:1;stroke-dasharray:3 4;fill:none}
+.cover{fill:var(--surface);fill-opacity:.5}
+.f-skarn{fill:var(--skarn)} .s-skarn{stroke:var(--skarn);fill:none} .x-skarn{fill:var(--skarn)}
+.f-subinterp{fill:var(--subinterp)} .s-subinterp{stroke:var(--subinterp);fill:none} .x-subinterp{fill:var(--subinterp)}
+.f-ftthreads{fill:var(--ftthreads)} .s-ftthreads{stroke:var(--ftthreads);fill:none} .x-ftthreads{fill:var(--ftthreads)}
+.f-threads{fill:var(--threads)} .s-threads{stroke:var(--threads);fill:none} .x-threads{fill:var(--threads)}
+.f-procs{fill:var(--procs)} .s-procs{stroke:var(--procs);fill:none} .x-procs{fill:var(--procs)}
+.f-prefork{fill:var(--prefork)} .s-prefork{stroke:var(--prefork);fill:none} .x-prefork{fill:var(--prefork)}
+</style>
+<rect class="bg" x="0.5" y="0.5" width="779" height="341" rx="10"/>
+<text class="t" x="24" y="34">Pure I/O: latency at 12 workers</text>
+<text class="st" x="24" y="55">bar to p50, line to p99, mark at p95 · labels: p50 / p99 in ms</text>
+<line x1="190.0" y1="72.0" x2="190.0" y2="294.0" class="b"/>
+<text x="190.0" y="312.0" text-anchor="middle">0.0</text>
+<line x1="284.0" y1="72.0" x2="284.0" y2="294.0" class="g"/>
+<text x="284.0" y="312.0" text-anchor="middle">0.5</text>
+<line x1="378.0" y1="72.0" x2="378.0" y2="294.0" class="g"/>
+<text x="378.0" y="312.0" text-anchor="middle">1.0</text>
+<line x1="472.0" y1="72.0" x2="472.0" y2="294.0" class="g"/>
+<text x="472.0" y="312.0" text-anchor="middle">1.5</text>
+<line x1="566.0" y1="72.0" x2="566.0" y2="294.0" class="g"/>
+<text x="566.0" y="312.0" text-anchor="middle">2.0</text>
+<line x1="660.0" y1="72.0" x2="660.0" y2="294.0" class="g"/>
+<text x="660.0" y="312.0" text-anchor="middle">2.5</text>
+<text x="425.0" y="332.0" text-anchor="middle" class="ax">milliseconds</text>
+<text x="178.0" y="100.0" text-anchor="end" class="lab">Skarn (actors)</text>
+<rect x="190.0" y="87.0" width="131.6" height="18.0" rx="2" class="f-skarn"/>
+<line x1="321.6" y1="96.0" x2="479.1" y2="96.0" class="s-skarn" stroke-width="2"/>
+<line x1="408.6" y1="89.0" x2="408.6" y2="103.0" class="s-skarn" stroke-width="2"/>
+<line x1="479.1" y1="92.0" x2="479.1" y2="100.0" class="s-skarn" stroke-width="2"/>
+<text x="488.1" y="100.0" class="val">0.7 / 1.5</text>
+<text x="178.0" y="136.0" text-anchor="end" class="lab">Python subinterp</text>
+<rect x="190.0" y="123.0" width="188.6" height="18.0" rx="2" class="f-subinterp"/>
+<line x1="378.6" y1="132.0" x2="538.9" y2="132.0" class="s-subinterp" stroke-width="2"/>
+<line x1="434.8" y1="125.0" x2="434.8" y2="139.0" class="s-subinterp" stroke-width="2"/>
+<line x1="538.9" y1="128.0" x2="538.9" y2="136.0" class="s-subinterp" stroke-width="2"/>
+<text x="547.9" y="136.0" class="val">1.0 / 1.9</text>
+<text x="178.0" y="172.0" text-anchor="end" class="lab">Python free-threaded</text>
+<rect x="190.0" y="159.0" width="163.4" height="18.0" rx="2" class="f-ftthreads"/>
+<line x1="353.4" y1="168.0" x2="538.6" y2="168.0" class="s-ftthreads" stroke-width="2"/>
+<line x1="411.8" y1="161.0" x2="411.8" y2="175.0" class="s-ftthreads" stroke-width="2"/>
+<line x1="538.6" y1="164.0" x2="538.6" y2="172.0" class="s-ftthreads" stroke-width="2"/>
+<text x="547.6" y="172.0" class="val">0.9 / 1.9</text>
+<text x="178.0" y="208.0" text-anchor="end" class="lab">Python threads (GIL)</text>
+<rect x="190.0" y="195.0" width="200.6" height="18.0" rx="2" class="f-threads"/>
+<line x1="390.6" y1="204.0" x2="543.6" y2="204.0" class="s-threads" stroke-width="2"/>
+<line x1="475.0" y1="197.0" x2="475.0" y2="211.0" class="s-threads" stroke-width="2"/>
+<line x1="543.6" y1="200.0" x2="543.6" y2="208.0" class="s-threads" stroke-width="2"/>
+<text x="552.6" y="208.0" class="val">1.1 / 1.9</text>
+<text x="178.0" y="244.0" text-anchor="end" class="lab">Python procs</text>
+<rect x="190.0" y="231.0" width="293.7" height="18.0" rx="2" class="f-procs"/>
+<line x1="483.7" y1="240.0" x2="628.4" y2="240.0" class="s-procs" stroke-width="2"/>
+<line x1="556.6" y1="233.0" x2="556.6" y2="247.0" class="s-procs" stroke-width="2"/>
+<line x1="628.4" y1="236.0" x2="628.4" y2="244.0" class="s-procs" stroke-width="2"/>
+<text x="637.4" y="244.0" class="val">1.6 / 2.3</text>
+<text x="178.0" y="280.0" text-anchor="end" class="lab">Python prefork</text>
+<rect x="190.0" y="267.0" width="133.5" height="18.0" rx="2" class="f-prefork"/>
+<line x1="323.5" y1="276.0" x2="552.7" y2="276.0" class="s-prefork" stroke-width="2"/>
+<line x1="428.4" y1="269.0" x2="428.4" y2="283.0" class="s-prefork" stroke-width="2"/>
+<line x1="552.7" y1="272.0" x2="552.7" y2="280.0" class="s-prefork" stroke-width="2"/>
+<text x="561.7" y="280.0" class="val">0.7 / 1.9</text>
+</svg>

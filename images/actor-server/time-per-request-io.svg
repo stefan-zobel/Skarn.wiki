@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 342" width="780" height="342" role="img" aria-label="Time per I/O request, one worker. 1 / throughput · accept, hand over, read, answer, close">
+<title>Time per I/O request, one worker. 1 / throughput · accept, hand over, read, answer, close</title>
+<style>
+svg{--surface:#ffffff;--ink:#17202c;--muted:#586476;--faint:#8b95a5;--rule:#dbe0e7;--grid:#e7ebf0;--skarn:#0b7d74;--subinterp:#3572a5;--threads:#8a94a6;--procs:#b07d12;--prefork:#7a4fa3;--ftthreads:#b3306b}
+@media (prefers-color-scheme: dark){svg{--surface:#161b22;--ink:#e6ebf1;--muted:#a2adbd;--faint:#74808f;--rule:#2b3440;--grid:#232b36;--skarn:#3cc2b4;--subinterp:#6aa6dc;--threads:#9aa4b5;--procs:#deaa3c;--prefork:#b38ae0;--ftthreads:#ec79a8}}
+.bg{fill:var(--surface);stroke:var(--rule)}
+text{font-family:ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, Menlo, monospace;font-size:12px;fill:var(--muted)}
+.t{font-family:-apple-system, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif;font-size:16px;font-weight:600;fill:var(--ink)}
+.st{font-family:-apple-system, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif;font-size:12.5px;fill:var(--muted)}
+.ax{font-family:-apple-system, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif;font-size:12px;fill:var(--faint)}
+.lab{font-family:-apple-system, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif;font-size:13px;fill:var(--ink)}
+.val{fill:var(--ink);font-weight:600}
+.g{stroke:var(--grid);stroke-width:1}
+.b{stroke:var(--rule);stroke-width:1}
+.ideal{stroke:var(--faint);stroke-width:1;stroke-dasharray:3 4;fill:none}
+.cover{fill:var(--surface);fill-opacity:.5}
+.f-skarn{fill:var(--skarn)} .s-skarn{stroke:var(--skarn);fill:none} .x-skarn{fill:var(--skarn)}
+.f-subinterp{fill:var(--subinterp)} .s-subinterp{stroke:var(--subinterp);fill:none} .x-subinterp{fill:var(--subinterp)}
+.f-ftthreads{fill:var(--ftthreads)} .s-ftthreads{stroke:var(--ftthreads);fill:none} .x-ftthreads{fill:var(--ftthreads)}
+.f-threads{fill:var(--threads)} .s-threads{stroke:var(--threads);fill:none} .x-threads{fill:var(--threads)}
+.f-procs{fill:var(--procs)} .s-procs{stroke:var(--procs);fill:none} .x-procs{fill:var(--procs)}
+.f-prefork{fill:var(--prefork)} .s-prefork{stroke:var(--prefork);fill:none} .x-prefork{fill:var(--prefork)}
+</style>
+<rect class="bg" x="0.5" y="0.5" width="779" height="341" rx="10"/>
+<text class="t" x="24" y="34">Time per I/O request, one worker</text>
+<text class="st" x="24" y="55">1 / throughput · accept, hand over, read, answer, close</text>
+<line x1="190.0" y1="72.0" x2="190.0" y2="294.0" class="b"/>
+<text x="190.0" y="312.0" text-anchor="middle">0</text>
+<line x1="300.0" y1="72.0" x2="300.0" y2="294.0" class="g"/>
+<text x="300.0" y="312.0" text-anchor="middle">50</text>
+<line x1="410.0" y1="72.0" x2="410.0" y2="294.0" class="g"/>
+<text x="410.0" y="312.0" text-anchor="middle">100</text>
+<line x1="520.0" y1="72.0" x2="520.0" y2="294.0" class="g"/>
+<text x="520.0" y="312.0" text-anchor="middle">150</text>
+<line x1="630.0" y1="72.0" x2="630.0" y2="294.0" class="g"/>
+<text x="630.0" y="312.0" text-anchor="middle">200</text>
+<text x="410.0" y="332.0" text-anchor="middle" class="ax">microseconds</text>
+<text x="178.0" y="100.0" text-anchor="end" class="lab">Skarn (actors)</text>
+<rect x="190.0" y="87.0" width="131.5" height="18.0" rx="2" class="f-skarn"/>
+<text x="330.5" y="100.0" class="val">60 µs</text>
+<text x="178.0" y="136.0" text-anchor="end" class="lab">Python subinterp</text>
+<rect x="190.0" y="123.0" width="195.4" height="18.0" rx="2" class="f-subinterp"/>
+<text x="394.4" y="136.0" class="val">89 µs</text>
+<text x="178.0" y="172.0" text-anchor="end" class="lab">Python free-threaded</text>
+<rect x="190.0" y="159.0" width="140.3" height="18.0" rx="2" class="f-ftthreads"/>
+<text x="339.3" y="172.0" class="val">64 µs</text>
+<text x="178.0" y="208.0" text-anchor="end" class="lab">Python threads (GIL)</text>
+<rect x="190.0" y="195.0" width="178.6" height="18.0" rx="2" class="f-threads"/>
+<text x="377.6" y="208.0" class="val">81 µs</text>
+<text x="178.0" y="244.0" text-anchor="end" class="lab">Python procs</text>
+<rect x="190.0" y="231.0" width="339.1" height="18.0" rx="2" class="f-procs"/>
+<text x="538.1" y="244.0" class="val">154 µs</text>
+<text x="178.0" y="280.0" text-anchor="end" class="lab">Python prefork</text>
+<rect x="190.0" y="267.0" width="172.6" height="18.0" rx="2" class="f-prefork"/>
+<text x="371.6" y="280.0" class="val">78 µs</text>
+</svg>
