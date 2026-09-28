@@ -1,1 +1,2 @@
 * [[Actors benchmark]]
+* [[Sedis benchmark]]
